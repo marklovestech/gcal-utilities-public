@@ -50,13 +50,6 @@ Day-counting is split into a two-step pipeline (extract → report) so the extra
 
 This repo is a public-facing description of tools that do things like enumerate personal calendar events and cross-account event copies. The source lives in a private repository because the OAuth and per-calendar logic is entangled with specific personal accounts. Reach out below if you'd like to adapt these patterns for your own workflow.
 
-## Coming soon to this repo
-
-- [ ] Sample redacted report output
-- [ ] Architecture diagram of the extract → report pipeline
-- [ ] Write-up: "counting residency days so a government will believe you"
-- [ ] Claude Code skill installation instructions (if generalized)
-
 ## Contact
 
-**Mark Porter** — [@marklovestech](https://github.com/marklovestech) · <mark@bonnieandmark.com>
+**Mark Porter** — [@marklovestech](https://github.com/marklovestech) · <mark@marklovestech.com>
